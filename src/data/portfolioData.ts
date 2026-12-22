@@ -644,11 +644,11 @@ export const projects: Array<{
     id: 1,
     title: "GPT-Vuln-Analyzer",
     description:
-      "LLM-assisted vulnerability analysis across multiple model backends, with DNS reconnaissance, subdomain enumeration, and structured vulnerability reasoning.",
+      "Security triage toolkit where every tool (Nmap, DNS, TLS, HTTP, JWT, PCAP, logs, API authorisation, cloud log ingest) gives two analyses side by side: deterministic findings from code, and a blind-first LLM review that has to reconcile with them claim by claim. The model can flag a finding but never clear one. Runs in CI and scheduled recon workflows, runs Sigma and OWASP CRS rules, and ships on PyPI as gva-analyzer.",
     github: "https://github.com/morpheuslord/GPT_Vuln-analyzer",
-    tags: ["Python", "LLMs", "Security Analysis"],
+    tags: ["Python", "LLMs", "Security Triage", "CI/CD", "Sigma"],
     cluster: "ai-security",
-    stars: 599,
+    stars: 597,
   },
   {
     id: 2,
@@ -669,6 +669,15 @@ export const projects: Array<{
     tags: ["Dataset", "LLM Research", "CVE Analysis"],
     cluster: "ai-security",
     stars: 69,
+  },
+  {
+    id: 14,
+    title: "SCB",
+    description:
+      "A very simple managed chatbot system: host it yourself, give it your documents and pages, and add one script tag to your site. It answers only from that material, cites its sources, and says so when the answer is not there. Behind the simple setup, the widget is locked to allowed origins with Cloudflare Turnstile and graded abuse bans, and the admin API runs in its own process behind a separate Cloudflare Access tunnel.",
+    github: "https://github.com/morpheuslord/simple_chat_bot",
+    tags: ["Python", "RAG", "LLMs", "pgvector", "Cloudflare"],
+    cluster: "ai-security",
   },
 
   // --- Security tooling and analysis (ordered by stars) ---
@@ -731,6 +740,15 @@ export const projects: Array<{
         url: "https://www.cnx-software.com/2026/08/06/picotty-project-enables-multi-target-serial-remote-management-through-raspberry-pi-pico-boards-and-pi-zero-2-w-sbc/",
       },
     ],
+  },
+  {
+    id: 13,
+    title: "Stackweight",
+    description:
+      "Reads Terraform and Ansible code without running it and estimates what the stack will cost per month on AWS, Azure and GCP, how much load each component carries for a given level of business activity, and which component saturates first. Every price traces to a dated provider price snapshot, uploads pass a hardened zip and YAML loader, and a self-hosted FastAPI server adds SSO, teams and role-based access.",
+    github: "https://github.com/morpheuslord/stackweight",
+    tags: ["Python", "Terraform", "Ansible", "FinOps", "FastAPI"],
+    cluster: "systems",
   },
   {
     id: 8,
