@@ -71,7 +71,7 @@ def main() -> None:
     # Top bar: prompt-style domain on the left, availability on the right.
     mono_s = font("mono", 20, "Medium")
     d.text((px(72), px(58)), ">", font=mono_s, fill=DIM)
-    d.text((px(94), px(58)), "chiranjeevi.site", font=mono_s, fill=FG)
+    d.text((px(94), px(58)), "chiranjeevi.top", font=mono_s, fill=FG)
 
     avail = "Available for opportunities"
     mono_xs = font("mono", 16, "Regular")
